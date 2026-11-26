@@ -1,10 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
 <meta charset="utf-8">
 <title>Drake Companion</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metamorphous&family=MedievalSharp&family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
- 
+
   :root{
     --parchment:#111a13;
     --parchment-2:#0d1510;
@@ -223,7 +226,6 @@
     letter-spacing:.02em;
     color:var(--moss-deep);
   }
-  
 
   /* traits/actions*/
   .entry{ margin:0 0 14px; font-size:16px; line-height:1.55; }
@@ -325,11 +327,12 @@
     .footer{padding:20px 18px 26px;}
   }
 </style>
-
+</head>
+<body>
 <div class="sheet">
 
   <div class="hero">
- <img src="https://i.imgur.com/YIoGoFm.jpeg" alt="Draconic Lyrielle">
+    <img src="https://i.imgur.com/YIoGoFm.jpeg" alt="Draconic Lyrielle">
     <div class="hero-text">
       <h1>Lyrielle wer Kendov Vahzen, Kontzu'krear di Vuljotnaak</h1>
       <p class="name-gloss">Lyrielle the Soaring Scholar, Illuminator of Darkness</p>
@@ -338,17 +341,17 @@
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Statistics</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Statistics</p>
     <div class="vitals">
       <div class="vital"><div class="k">Armor Class</div><div class="v">21</div><div class="sub">20 base +1 Draconic Rebirth</div></div>
-      <div class="vital"><div class="k">Hit Points</div><div class="v">93</div><div class="sub">16d10 (ranger lvl) +8 Draconic Rebirth</div></div>
+      <div class="vital"><div class="k">Hit Points</div><div class="v">93</div><div class="sub">85 (ranger lvl 16) +8 Draconic Rebirth</div></div>
       <div class="vital"><div class="k">Speed</div><div class="v">70 ft.</div><div class="sub">fly 70 ft. · 40 base +30 Horseshoes</div></div>
       <div class="vital"><div class="k">Prof. Bonus</div><div class="v">+6</div><div class="sub">equals yours, by character level 20</div></div>
     </div>
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Ability Scores</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Ability Scores</p>
     <div class="abilities">
       <div class="ability"><div class="name">STR</div><div class="score">16</div><div class="mod">+3</div></div>
       <div class="ability"><div class="name">DEX*</div><div class="score">12</div><div class="mod">+1</div></div>
@@ -361,24 +364,26 @@
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Dossier</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Dossier</p>
     <div class="dossier">
       <div><b>Saving Throws</b> Dex +7, Wis +8</div>
-      <div><b>Size</b> Large </div>
-      <div><b>Damage Immunities</b> chosen essence type (acid, cold, fire, lightning, or poison)</div>
+      <div><b>Size</b> Large</div>
+      <div><b>Damage Immunities</b> chosen essence type (acid, cold, fire, lightning, poison, or psychic)</div>
       <div><b>Senses</b> Darkvision 60 ft., Passive Perception 12</div>
       <div><b>Languages</b> Draconic</div>
     </div>
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Traits</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Traits</p>
 
-    <p class="entry"><span class="lead">Draconic Essence.</span> Chosen each time you summon the drake: acid, cold, fire, lightning, or poison. That choice sets the drake's damage immunity and the damage type of its Infused Strikes, Bite, and Magic/Empowered Fang dice. <em> Fire is the assumed type for this sheet.</em></p>
+    <p class="entry"><span class="lead">Draconic Essence.</span> Chosen each time you summon the drake: acid, cold, fire, lightning, poison, or psychic (Eldritch Blood). That choice sets the drake's damage immunity and the damage type of its Infused Strikes, Bite, and Magic/Empowered Fang dice. Lyrielle gains resistance to the chosen type while the drake is summoned (Bond of Fang and Scale). <em>Fire is the assumed type for this sheet.</em></p>
+
+    <p class="entry"><span class="lead">Eldritch Blood.</span> Lyrielle consumed Eldritch Blood in her battle with an Outsider, which adds Psychic to the Draconic Essence options. When Drake's Breath deals Psychic damage, she can expend a spell slot of 1st level or higher. Each target that fails the save has its attack rolls and saving throws reduced by 1d4 until the start of Lyrielle's next turn.</p>
 
     <p class="entry"><span class="lead">Wings of the Bond.</span> While summoned, the drake has a flying speed equal to its walking speed.</p>
 
-    <p class="entry"><span class="lead">Drake Mount.</span> The drake is Large-sized. You may ride it as a mount if you are Medium or smaller. </p>
+    <p class="entry"><span class="lead">Drake Mount.</span> The drake is Large-sized. You may ride it as a mount if you are Medium or smaller, and riding it does not stop it from using its flying speed.</p>
 
     <p class="entry"><span class="lead">Magic Fang.</span> The drake's Bite deals an extra 2d6 damage of its Draconic Essence type.</p>
 
@@ -386,38 +391,37 @@
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Actions</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Actions</p>
 
-        <p class="entry"><span class="lead">Bite.</span> <em>Melee Weapon Attack:</em> +12 to hit (+9 base, +3 Wraps of Unarmed Power), reach 5 ft., one target. <em>Hit:</em> 1d6 + 9 piercing or force damage, your choice, plus 2d6 elemental damage (Magic Fang), plus 1d6 fire damage that ignores resistance (Draconic Rebirth).</p>
+    <p class="entry"><span class="lead">Bite.</span> <em>Melee Weapon Attack:</em> +12 to hit (+9 base, +3 Wraps of Unarmed Power), reach 5 ft., one target. <em>Hit:</em> 1d6 + 9 piercing or force damage, your choice, plus 2d6 elemental damage (Magic Fang), plus 1d6 fire damage that ignores resistance (Draconic Rebirth).</p>
 
-    <p class="entry"><span class="lead">Summon the Drake</span> <span class="tag gold">1/Long Rest, or a Spell Slot</span> <span class="tag">Lyrielle action</span>  
-       <br>  As an action, summon the drake into an unoccupied space within 30 feet, choosing its Draconic Essence fresh. With Draconic Rebirth equipped, it takes its turn immediately after yours, no command needed. It remains until dropped to 0 HP, resummoned, or you die.</p>
-
+    <p class="entry"><span class="lead">Summon the Drake</span> <span class="tag gold">1/Long Rest, or a Spell Slot</span> <span class="tag">Lyrielle action</span>
+      <br> As an action, summon the drake into an unoccupied space within 30 feet, choosing its Draconic Essence fresh. With Draconic Rebirth equipped, it takes its turn immediately after yours, no command needed. It remains until dropped to 0 HP, resummoned, or you die.</p>
 
     <p class="entry"><span class="lead">Drake's Breath</span> <span class="tag gold">1/Long Rest, or 3rd-lvl+ Slot</span> <span class="tag">Lyrielle action</span>
-          <br> As an action, Lyrielle or her Drake exhale a 30 foot cone of elements. Choose Acid, Cold, Fire, Lightning, or Poison damage - the choice doesn't need to match your drake's Draconic Essence.
-           <br> Dexterity Saving Throw: DC17, each creature in the Cone.
-           <br> Failure: 10d6 damage of the chosen type.
-           <br> Success: Half as much damage.</p>
+      <br> As an action, Lyrielle or her Drake exhale a 30 foot cone of elements. Choose Acid, Cold, Fire, Lightning, Poison, or Psychic damage. The choice doesn't need to match your drake's Draconic Essence.
+      <br> Dexterity Saving Throw: DC 18 (8 + proficiency +6 + Lyrielle's Wisdom +4), each creature in the Cone.
+      <br> Failure: 10d6 damage of the chosen type.
+      <br> Success: Half as much damage.</p>
 
-    <p class="entry"><span class="lead">Recharge</span> <span class="tag gold">Recharge 6</span> <span class="tag">Lyrielle feature</span>
-       <br> Once you've used Drake's Breath, roll a d6 at the start of each of your turns while in combat; on a 6, you regain the use of Drake's Breath immediately, without a rest or a spell slot. Becomes a 5–6 recharge during Inferno Ascendant. This only triggers during initiatve.
+    <p class="entry"><span class="lead">Recharge</span> <span class="tag gold">Recharge 6</span> <span class="tag">Mask of the Dragon</span>
+      <br> Once you've used Drake's Breath, roll a d6 at the start of each of your turns while in combat; on a 6, you regain the use of Drake's Breath immediately, without a rest or a spell slot. Becomes a 5-6 recharge during Inferno Ascendant. This only triggers during initiative.</p>
 
-    <p class="entry"><span class="lead">Shared Senses</span> <span class="tag">Lyrielle bonus action</span> 
-       <br> See or hear through the drake's senses until the start of your next turn. While you do, you're blinded and/or deafened to your own surroundings — whichever of the drake's senses you're tapping into — and you lose your own sense of taste for the duration.</p>
+    <p class="entry"><span class="lead">Shared Senses</span> <span class="tag">Lyrielle bonus action</span>
+      <br> See or hear through the drake's senses until the start of your next turn. While you do, you're blinded and/or deafened to your own surroundings (whichever of the drake's senses you're tapping into) and you lose your own sense of taste for the duration.</p>
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Reactions</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Reactions</p>
 
     <p class="entry"><span class="lead">Infused Strikes.</span> When another creature within 30 feet that the drake can see hits a target with a weapon attack, the drake infuses the strike, adding 1d6 damage of its Draconic Essence type.</p>
 
-    <p class="entry"><span class="lead">Reflexive Resistance</span> <span class="tag gold">6/Long Rest</span> <span class="tag">Lyrielle reaction</span> 
-      <br> When either you or the drake takes damage while you're within 30 feet of each other, you can use your reaction to give yourself or the drake resistance to that instance of damage. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+    <p class="entry"><span class="lead">Reflexive Resistance</span> <span class="tag gold">6/Long Rest</span> <span class="tag">Lyrielle reaction</span>
+      <br> When either you or the drake takes damage while you're within 30 feet of each other, you can use your reaction to give yourself or the drake resistance to that instance of damage. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Carried Equipment</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Carried Equipment</p>
 
     <div class="item-card">
       <h3>Green's Blessing Glory Scales <span class="tag" style="margin-left:0;">equipped, attuned by Lyrielle</span></h3>
@@ -427,7 +431,7 @@
       <div class="sub-power">
         <p><span class="sp-name">Mending Breath</span> <span class="tag gold">1/Long Rest</span> <span class="tag">Lyrielle action</span>
           <br>
-          Once per day the dragon may replace their breath weapon with a 30 foot cone that heals for 8d8 + Wis Mod.</p>
+          Once per day the dragon may replace their breath weapon with a 30 foot cone that heals for 8d8 + 4 (Lyrielle's Wisdom modifier).</p>
       </div>
       <div class="sub-power">
         <p><span class="sp-name">Innate Spellcasting.</span> The Dragon gains an innate spellcasting ability if they do not have one already. The Dragon's innate spellcasting ability is Wisdom. They may cast the following spells requiring no material components:</p>
@@ -458,29 +462,28 @@
         <p><span class="sp-name">Flame-Bound Strike.</span> The drake's attacks carry controlled fire: its Bite deals an extra 1d6 fire damage that ignores resistance; its other natural attacks deal an extra 1d4 fire damage. On a critical hit, creatures the drake chooses within 5 feet make a DC 15 Dexterity save or take 1d6 fire damage.</p>
       </div>
       <div class="sub-power">
-        <p><span class="sp-name">Twin Assault</span> <span class="tag fire">1/Long Rest</span> 
+        <p><span class="sp-name">Twin Assault</span> <span class="tag fire">1/Long Rest</span>
           <br>
-              When you take the Attack action, the drake may make one free attack. If both of your attacks hit the same target this turn, the drake's attack deals maximum fire damage.</p>
+          When you take the Attack action, the drake may make one free attack. If both of your attacks hit the same target this turn, the drake's attack deals maximum fire damage.</p>
       </div>
       <div class="sub-power">
-        <p><span class="sp-name">Inferno Ascendant</span> <span class="tag fire">1/Long Rest</span> <span class="tag">action, 1 minute</span> 
-              <br> Invokes Varmyrr's calm flame. For the duration: the drake's attacks deal an extra 1d6 fire damage, the drake gains one extra attack when it takes the Attack action, and your Dragon Breath recharge check (see Actions) becomes a 5–6.</p>
+        <p><span class="sp-name">Inferno Ascendant</span> <span class="tag fire">1/Long Rest</span> <span class="tag">action, 1 minute</span>
+          <br> Invokes Varmyrr's calm flame. For the duration: the drake's attacks deal an extra 1d6 fire damage, the drake gains one extra attack when it takes the Attack action, and your Dragon Breath recharge check (see Actions) becomes a 5-6.</p>
       </div>
       <div class="sub-power">
-        <p><span class="sp-name">Tranquil Roar</span> <span class="tag">when Inferno Ascendant ends</span> 
-          <br>The drake releases a calming roar. Enemies of your choice within 30 feet make a DC 15 Wisdom save or are frightened until the end of their next turn. Allies in that range gain 1d6 + your Wisdom modifier temporary hit points.</p>
+        <p><span class="sp-name">Tranquil Roar</span> <span class="tag">when Inferno Ascendant ends</span>
+          <br>The drake releases a calming roar. Enemies of your choice within 30 feet make a DC 15 Wisdom save or are frightened until the end of their next turn. Allies in that range gain 1d6 + 4 (Lyrielle's Wisdom modifier) temporary hit points.</p>
       </div>
     </div>
 
-
     <div class="item-card">
-      <h3>Minor Boon of Adore — Freedom of Form</h3>
-      <p class="item-meta">Boon</p>
-      <p>  <span class="tag gold">Lyrielle Wild Shape</span> <span class="tag">action, lasts 1 hour or until dusk</span> 
-          <br>  
+      <h3>Minor Boon of Adore: Freedom of Form</h3>
+      <p class="item-meta">Boon · rare</p>
+      <p><span class="tag gold">Lyrielle Wild Shape</span> <span class="tag">action, costs one use of Wild Shape</span>
+        <br>
         Transform the drake into a CR 0 Commoner stat block. In this form it appears as a slightly feral duplicate of Lyrielle, keeping a few visible draconic tells: draconic horns, slitted draconic eyes, and patches of visible scale.</p>
       <p>The drake keeps its own alignment, personality, and mental ability scores, but takes on the Commoner's physical ability scores.</p>
-      <p><span class="sp-name">Duration.</span> Until the end of the drake's next short rest or until the next dusk, if it eats a full meal before dusk while transformed. It reverts early if the effect is dismissed (no action required) or if it falls unconscious.</p>
+      <p><span class="sp-name">Duration.</span> Until the end of the next short rest. If it eats a full meal before dusk while transformed, it lasts until the next dusk instead. It reverts early if the effect is dismissed (no action required) or if it falls unconscious.</p>
     </div>
 
     <div class="item-card mount">
@@ -497,24 +500,26 @@
 
     <div class="item-card mount">
       <h3>Wraps of Unarmed Power +3</h3>
-            <p class="item-meta">Very Rare</p>
-      <p> While wearing these wraps, you have a bonus to attack rolls and damage rolls made with your Unarmed Strikes. The bonus is determined by the wraps’ rarity, and those strikes deal your choice of Force damage or their normal damage type. The bonus is already included in the character stats.</p>
+      <p class="item-meta">Very Rare</p>
+      <p>While wearing these wraps, you have a bonus to attack rolls and damage rolls made with your Unarmed Strikes. The bonus is determined by the wraps' rarity, and those strikes deal your choice of Force damage or their normal damage type. The bonus is already included in the character stats.</p>
     </div>
 
   </div>
 
   <div class="section">
-    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"/></svg>Rider Synergy — Mounted Combatant</p>
+    <p class="section-title"><svg class="twig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22V4M12 4l-5 4M12 8l5-4M12 12l-4 3M12 14l4 3"></path></svg>Rider Synergy: Mounted Combatant</p>
     <div class="item-card rider">
-      <p class="item-meta">LV8 — Mounted Combatant Feat. Works in tandem for Drake and Lyrielle</p>
+      <p class="item-meta">LV8 · Mounted Combatant Feat. Works in tandem for Drake and Lyrielle</p>
       <p><span class="sp-name"><b>Mounted Strike.</b></span> While mounted, Lyrielle has advantage on attack rolls against any unmounted creature within 5 feet of the drake that is at least one size smaller than it.</p>
-      <p><span class="sp-name"><b>Leap Aside.</b></span> If the drake is subjected to an effect that lets it make a Dexterity save for half damage, it takes no damage on a success and half on a failure instead — as long as Lyrielle is riding it and neither is incapacitated.</p>
+      <p><span class="sp-name"><b>Leap Aside.</b></span> If the drake is subjected to an effect that lets it make a Dexterity save for half damage, it takes no damage on a success and half on a failure instead, as long as Lyrielle is riding it and neither is incapacitated.</p>
       <p><span class="sp-name"><b>Veer.</b></span> While mounted, Lyrielle can force an attack that hits the drake to hit her instead, if she isn't incapacitated.</p>
     </div>
   </div>
 
   <div class="footer">
-    <p class="footer-text">Art by <a href="https://bsky.app/profile/fudgemellow.bsky.social">FudgeMellow</a> </p>
+    <p class="footer-text">Art by <a href="https://bsky.app/profile/fudgemellow.bsky.social">FudgeMellow</a></p>
   </div>
 
 </div>
+</body>
+</html>
